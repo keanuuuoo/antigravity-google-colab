@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "colab-mcp": {
+      "command": "uvx",
+      "args": [
+        "--quiet",
+        "--python",
+        "3.13",
+        "git+https://github.com/googlecolab/colab-mcp"
+      ],
+      "env": {
+        "PYTHONWARNINGS": "ignore"
+      },
+      "timeoutSeconds": 600
+    }
+  }
+}

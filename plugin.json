@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "google-colab",
+  "displayName": "Google Colab",
+  "version": "1.0.0",
+  "description": "Connect Antigravity to live Google Colab browser notebooks (colab-mcp), remote CPU/GPU/TPU CLI runtimes (google-colab-cli), and Drive .ipynb files.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Connect to my open Google Colab browser notebook and inspect its cells",
+    "Check my Google Colab sessions and compute unit usage without starting a new VM",
+    "Run a local Python script on a Google Colab CPU runtime and stop the VM when done"
+  ],
+  "author": {
+    "name": "keanuuuoo",
+    "url": "https://github.com/keanuuuoo"
+  },
+  "homepage": "https://github.com/keanuuuoo/antigravity-google-colab",
+  "repository": "https://github.com/keanuuuoo/antigravity-google-colab",
+  "license": "Apache-2.0",
+  "keywords": [
+    "colab",
+    "google-colab",
+    "jupyter",
+    "notebook",
+    "gpu",
+    "tpu",
+    "mcp"
+  ]
+}

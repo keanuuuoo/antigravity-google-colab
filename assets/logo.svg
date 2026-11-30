@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer left C-ring (Google Colab amber/orange) -->
+  <path d="M51 34C35.536 34 23 46.536 23 62C23 77.464 35.536 90 51 90C58.2 90 64.76 87.28 69.72 82.8" stroke="#F9AB00" stroke-width="14" stroke-linecap="round"/>
+  <!-- Inner left arc -->
+  <path d="M51 48C43.268 48 37 54.268 37 62C37 69.732 43.268 76 51 76" stroke="#E8710A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Outer right O-ring -->
+  <path d="M77 34C92.464 34 105 46.536 105 62C105 77.464 92.464 90 77 90C69.8 90 63.24 87.28 58.28 82.8" stroke="#E8710A" stroke-width="14" stroke-linecap="round"/>
+  <!-- Inner right accent -->
+  <path d="M77 48C84.732 48 91 54.268 91 62C91 69.732 84.732 76 77 76" stroke="#F9AB00" stroke-width="10" stroke-linecap="round"/>
+</svg>

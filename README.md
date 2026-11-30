@@ -192,4 +192,6 @@ This plugin packages and integrates official open-source Google Colab tooling fo
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Copyright 2026 [keanuuuoo](https://github.com/keanuuuoo). Licensed under the [Apache License 2.0](LICENSE).
+
+Reuse, modification, and redistribution are permitted provided that the copyright notice and [NOTICE](NOTICE) attribution are preserved in all copies and derivative works.
